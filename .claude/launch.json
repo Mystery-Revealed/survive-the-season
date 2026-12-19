@@ -10,7 +10,7 @@
     {
       "name": "claim-the-land",
       "runtimeExecutable": "node",
-      "runtimeArgs": ["D:/Texas History/Claim the Land Game/server/src/index.js"],
+      "runtimeArgs": ["E:/Mystery Revealed/Apps and Games/Texas History/Claim the Land Game/server/src/index.js"],
       "port": 4000
     }
   ]
